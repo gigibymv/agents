@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-retro-bg: #fdfcf0;
+  --color-retro-teal: #00a89c;
+  --color-retro-pink: #ff6b6b;
+  --color-retro-mustard: #f0a500;
+}
+
+body {
+  background-color: var(--color-retro-bg);
+  @apply text-gray-800 font-sans;
+}
